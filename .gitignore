@@ -1,0 +1,73 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+build/
+**/dist/
+**/build/
+.next/
+.nuxt/
+out/
+.output/
+
+# Caches
+.cache/
+.parcel-cache/
+.eslintcache
+.vite/
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+**/coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Uploads & generated media
+backend/uploads/
+**/uploads/
+
+# Secrets (specific)
+backend/image-dress-converter-*.json
+
+# Framework/platform
+.vercel/
+.netlify/
+.turbo/
+
+# Misc
+*.orig
+*.log.*
+
+
